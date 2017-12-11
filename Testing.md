@@ -35,5 +35,6 @@
 	8. An admin creates a user 9. An admin lists all users 10. An admin edits/updates a particular user 11. An admin removes a user
 		* Login as admin, on homepage, go to admin profile page, can see a list of users, can create new one given user name and email address. Click into a user to edit password, update user information. Click delete to delete user.
 
+[Take me where](#here)
 
 	   
