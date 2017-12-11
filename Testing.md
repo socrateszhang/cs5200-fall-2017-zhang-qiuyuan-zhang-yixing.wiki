@@ -7,6 +7,7 @@
    * run on server http://localhost:8080/JPAMOVIES
 
 * Test
+[anchor](#anchor)
 	1. A user related to another user, e.g., a fan follows their favorite cricket player, a manager gives an employee a raise, an airbnb guest leaves a message for their host, etc.
 		* User likes another user. Login as alice/alice from home page, click into a movie listed, see a list of comments on the movie detail page, click on one of the users, and click on like.  Go to back to home page, go to alice's profile page, shows a list of liked people at the bottom
     
