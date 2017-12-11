@@ -7,7 +7,7 @@
    * run on server http://localhost:8080/JPAMOVIES
 
 * Test
-[anchor](#anchor)
+
 	1. A user related to another user, e.g., a fan follows their favorite cricket player, a manager gives an employee a raise, an airbnb guest leaves a message for their host, etc.
 		* User likes another user. Login as alice/alice from home page, click into a movie listed, see a list of comments on the movie detail page, click on one of the users, and click on like.  Go to back to home page, go to alice's profile page, shows a list of liked people at the bottom
     
@@ -33,7 +33,7 @@
 		* A movie contains a list of directors and a list of actors. Login in as admin/admin, you can edit any movie in the database from profile page and add, remove any actors, directors from it. 
 
 	8. An admin creates a user 9. An admin lists all users 10. An admin edits/updates a particular user 11. An admin removes a user
-
+[anchor](#anchor)
 		* Login as admin, on homepage, go to admin profile page, can see a list of users, can create new one given user name and email address. Click into a user to edit password, update user information. Click delete to delete user.
 
 
