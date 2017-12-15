@@ -9,7 +9,7 @@
 
 * Test
 
-	###1. A user related to another user, e.g., a fan follows their favorite cricket player, a manager gives an employee a raise, an airbnb guest leaves a message for their host, etc.
+	1. A user related to another user, e.g., a fan follows their favorite cricket player, a manager gives an employee a raise, an airbnb guest leaves a message for their host, etc.
 		* User likes another user. Login as alice/alice from home page, click into a movie listed, see a list of comments on the movie detail page, click on one of the users, and click on like.  Go to back to home page, go to alice's profile page, shows a list of liked people at the bottom
     
 	2. A user searches for list of domain objects that match a criteria, e.g., search for movies with a title, search for events around boston, search for restaurants near me, etc.
@@ -36,4 +36,4 @@
 	8. An admin creates a user 9. An admin lists all users 10. An admin edits/updates a particular user 11. An admin removes a user
 		* Login as admin, on homepage, go to admin profile page, can see a list of users, can create new one given user name and email address. Click into a user to edit password, update user information. Click delete to delete user.
 
-	   
+	   [9](#9)
