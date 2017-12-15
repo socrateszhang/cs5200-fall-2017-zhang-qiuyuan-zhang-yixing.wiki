@@ -1,7 +1,8 @@
 # Testing
 
 * Set up
-   * in persistence.xml, update user, password and database url 
+   * clone project onto local directory, configure it to be a JPA project
+   * in src/META-INF/persistence.xml, update user, password and database url 
    * user TestDaos.main() to add some initial data to database
    * link project with a tomcat server
    * run on server http://localhost:8080/JPAMOVIES
